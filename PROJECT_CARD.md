@@ -34,8 +34,7 @@ YourHome is a House Management System that connects users with service providers
 
 ## Relationships
 
-- **Hierarchy:** No abstract class or inheritance hierarchy is implemented in the current version.
-- **Owns a list:** `Ticket` holds a list of `Offer` objects representing offers submitted by providers for that ticket.
+- **Hierarchy:** The repository interfaces (UserRepository, AdminRepository, ProviderRepository, BookingRepository, TicketRepository, and OfferRepository) extend Spring Data JPA's JpaRepository interface. There is no custom abstract class with subclasses at the moment!
 - **Enum:** Three enums are implemented:
   - `BookingStatus`: Pending, Confirmed, Cancelled.
   - `TicketStatus`: Open, InProgress, Closed.
