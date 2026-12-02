@@ -34,7 +34,9 @@ YourHome is a House Management System that connects users with service providers
 
 ## Relationships
 
-- **Hierarchy:** The repository interfaces (UserRepository, AdminRepository, ProviderRepository, BookingRepository, TicketRepository, and OfferRepository) extend Spring Data JPA's JpaRepository interface. There is no custom abstract class with subclasses at the moment!
+- **Hierarchy 1:** Abstract class Person with subclasses User, Provider, and Admin. The method each subclass does differently: getRole(), which returns the specific role of each person.
+
+- **Hierarchy 2:** Abstract class Service with subclasses CleaningService, PlumbingService, and ElectricalService. The method each subclass does differently: calculatePrice(), which calculates the price according to the type of household service.
 - **Enum:** Three enums are implemented:
   - `BookingStatus`: Pending, Confirmed, Cancelled.
   - `TicketStatus`: Open, InProgress, Closed.
