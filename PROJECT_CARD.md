@@ -9,7 +9,7 @@
 | Rineld Delimeta | RineldD |
 | Alvin Komino | alvink01 |
 
-**Repository:** 
+**Repository:** https://github.com/alvink01/JavaProject
 
 ## The idea
 
