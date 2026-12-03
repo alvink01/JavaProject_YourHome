@@ -6,8 +6,9 @@
 
 | Name | GitHub username |
 |------|-----------------|
-| Rineld Delimeta | RineldD |
 | Alvin Komino | alvink01 |
+| Rineld Delimeta | RineldD |
+
 
 **Repository:** https://github.com/alvink01/JavaProject
 
