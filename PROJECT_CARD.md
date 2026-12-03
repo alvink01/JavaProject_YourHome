@@ -13,7 +13,7 @@
 
 ## The idea
 
-YourHome is a House Management System that connects users with service providers who can help them with household tasks and maintenance. Users can book services, submit service requests, receive offers from providers, and manage their bookings.
+YourHome is a Java console application for managing household service providers and their bookings. It allows users to create and view customers, service providers and bookings, as well as delete existing objects.
 
 **Who uses it, and what they want to get done:**
 
