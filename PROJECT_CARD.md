@@ -10,7 +10,7 @@
 | Rineld Delimeta | RineldD |
 
 
-**Repository:** https://github.com/alvink01/JavaProject
+**Repository:** https://github.com/alvink01/JavaProject_YourHome
 
 ## The idea
 
