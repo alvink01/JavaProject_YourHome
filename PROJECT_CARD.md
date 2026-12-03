@@ -29,17 +29,14 @@ YourHome is a Java console application for managing household service providers 
 | Admin | Stores administrator information and login credentials. |
 | Provider | Stores service provider information, including skills, experience, availability, and hourly rate. |
 | Booking | Represents a service booking made by a user with a provider, including date, hours, cost, and status. |
-| Ticket | Represents a household service request submitted by a user, including its description, category, date, and offers. |
 | Offer | Represents a price offer submitted by a provider in response to a service request. |
 
 ## Relationships
 
-- **Hierarchy 1:** Abstract class Person with subclasses User, Provider, and Admin. The method each subclass does differently: getRole(), which returns the specific role of each person.
+- **Hierarchy 1:** Abstract class Service with subclasses CleaningService, PlumbingService, and ElectricalService. The method each subclass does differently: calculatePrice(), which calculates the price according to the type of household service.
 
-- **Hierarchy 2:** Abstract class Service with subclasses CleaningService, PlumbingService, and ElectricalService. The method each subclass does differently: calculatePrice(), which calculates the price according to the type of household service.
 - **Enum:** Three enums are implemented:
   - `BookingStatus`: Pending, Confirmed, Cancelled.
-  - `TicketStatus`: Open, InProgress, Closed.
   - `OfferStatus`: Pending, Accepted, Rejected.
   
   Each enum represents the current status of a booking, service request, or offer.
@@ -48,9 +45,23 @@ YourHome is a Java console application for managing household service providers 
 
 At least four actions:
 
-1. Register and log in as a user or service provider.
-2. Browse available service providers and view their information.
-3. Create and manage household service bookings.
-4. Submit household service requests (tickets).
-5. Submit, accept, and reject provider offers.
-6. Manage users, providers, bookings, and tickets through the administrator dashboard.
+1.Create User – create a new customer object.
+2.Show Users – display all registered customers.
+3.Delete User – remove a customer object from the list.
+4.Create Service Provider – create an independent service provider.
+5.Show Service Providers – display all service providers.
+6.Delete Service Provider – remove a provider object from the list.
+7.Create Booking – create a booking by selecting a user and a service provider.
+8.Show Bookings – display all existing bookings.
+9.Delete Booking – remove a booking object from the list.
+10.Exit - exits the program
+
+
+## Sprint 2
+
+What the finished program will do that this version will not, in one sentence:
+
+Another abstract class gets added now differentiating each person that uses the app.
+- **Hierarchy 2:** Abstract class Person with subclasses User, Provider, and Admin. The method each subclass does differently: getRole(), which returns the specific role of each person.
+Also a user interface gets implemented into the app.
+
