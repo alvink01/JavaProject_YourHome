@@ -63,5 +63,6 @@ What the finished program will do that this version will not, in one sentence:
 
 Another abstract class gets added now differentiating each person that uses the app.
 - **Hierarchy 2:** Abstract class Person with subclasses User, Provider, and Admin. The method each subclass does differently: getRole(), which returns the specific role of each person.
+
 Also a user interface gets implemented into the app.
 
