@@ -47,14 +47,23 @@ YourHome is a Java console application for managing household service providers 
 At least four actions:
 
 1.Create User – create a new customer object.
+
 2.Show Users – display all registered customers.
+
 3.Delete User – remove a customer object from the list.
+
 4.Create Service Provider – create an independent service provider.
+
 5.Show Service Providers – display all service providers.
+
 6.Delete Service Provider – remove a provider object from the list.
+
 7.Create Booking – create a booking by selecting a user and a service provider.
+
 8.Show Bookings – display all existing bookings.
+
 9.Delete Booking – remove a booking object from the list.
+
 10.Exit - exits the program
 
 
